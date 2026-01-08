@@ -1,0 +1,25 @@
+{
+  "name": "ba",
+  "owner": {
+    "name": "Christopher Rock",
+    "email": "chris@tilde.technology"
+  },
+  "metadata": {
+    "description": "Ba: Enabling Contexts for Knowledge Creation - Claude Code plugins for AI-human knowledge collaboration",
+    "url": "https://github.com/therealchrisrock/basho"
+  },
+  "plugins": [
+    {
+      "name": "knowledge-manager",
+      "source": "./knowledge-manager",
+      "description": "Foundational knowledge management plugin embodying SECI/GRAI models for AI-human knowledge collaboration",
+      "version": "0.1.0"
+    },
+    {
+      "name": "km-notion",
+      "source": "./km-notion",
+      "description": "Notion-specific knowledge management patterns extending knowledge-manager with SECI, PARA, CODE, and Notion-native architectures",
+      "version": "0.1.0"
+    }
+  ]
+}

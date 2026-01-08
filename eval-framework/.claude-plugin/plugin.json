@@ -1,0 +1,19 @@
+{
+  "name": "eval-framework",
+  "version": "0.1.0",
+  "description": "Generic evaluation framework for Claude Code. Define rubrics as YAML configs, invoke a universal judge agent to evaluate content or behavior against criteria. Supports project-local rubrics (.claude/evals/) and plugin-based rubrics for reusability.",
+  "author": {
+    "name": "Christopher Rock",
+    "email": "chris@tilde.technology"
+  },
+  "keywords": [
+    "evaluation",
+    "rubrics",
+    "quality-gates",
+    "validation",
+    "brand-voice",
+    "code-review",
+    "content-review"
+  ],
+  "license": "MIT"
+}

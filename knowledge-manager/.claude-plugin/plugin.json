@@ -1,0 +1,15 @@
+{
+  "name": "knowledge-manager",
+  "version": "0.1.0",
+  "description": "Foundational knowledge management plugin embodying SECI/GRAI models for AI-human knowledge collaboration. Provides theoretical and methodological foundations that tool-specific plugins can extend.",
+  "author": {
+    "name": "Christopher Rock",
+    "email": "chris@tilde.technology"
+  },
+  "commands": "./commands/",
+  "agents": [
+    "./agents/knowledge-phase-advisor.md",
+    "./agents/knowledge-synthesizer.md"
+  ],
+  "skills": "./skills/"
+}

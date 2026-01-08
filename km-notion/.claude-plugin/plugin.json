@@ -1,0 +1,24 @@
+{
+  "name": "km-notion",
+  "version": "0.1.0",
+  "description": "Notion-specific knowledge management patterns extending knowledge-manager. Implements SECI phases, PARA organization, CODE workflow, and Notion-native architecture patterns.",
+  "author": {
+    "name": "Christopher Rock",
+    "email": "chris@tilde.technology"
+  },
+  "commands": "./commands/",
+  "agents": [
+    "./agents/notion-externalizer.md"
+  ],
+  "skills": "./skills/",
+  "mcpServers": {
+    "notion": {
+      "command": "npx",
+      "args": ["-y", "@suekou/mcp-notion-server"],
+      "env": {
+        "NOTION_API_TOKEN": "${NOTION_TOKEN}",
+        "NOTION_MARKDOWN_CONVERSION": "true"
+      }
+    }
+  }
+}
